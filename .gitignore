@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Backend build
+backend/dist/
+
+# Frontend
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+
+# Env files - never commit real secrets
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# OS
+.DS_Store
